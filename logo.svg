@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 120" role="img" aria-label="StudyAlong logo: a parent and child sharing an open book">
+<rect width="120" height="120" rx="28" fill="#17325C"/>
+<circle cx="46" cy="36" r="11" fill="#FFC93C"/>
+<path d="M28 71Q28 52 46 52Q64 52 64 71Z" fill="#FFC93C"/>
+<circle cx="80" cy="47" r="8" fill="#8CC8FF"/>
+<path d="M66 71Q66 58 80 58Q94 58 94 71Z" fill="#8CC8FF"/>
+<path d="M20 76Q40 68 60 77Q80 68 100 76V99Q80 91 60 100Q40 91 20 99Z" fill="#fff"/>
+<path d="M60 77V100" stroke="#17325C" stroke-width="2.5"/>
+</svg>
